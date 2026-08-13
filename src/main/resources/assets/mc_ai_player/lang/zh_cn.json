@@ -1,0 +1,11 @@
+{
+  "itemGroup.mcaiplayer": "MC AI 玩家",
+  "key.categories.mcaiplayer": "MC AI 玩家模组",
+  "commands.mcaiplayer.mode": "AI 模式已切换为 %s",
+  "commands.mcaiplayer.stop": "已停止 AI 控制",
+  "commands.mcaiplayer.start": "已启动 AI 控制，模式：%s",
+  "commands.mcaiplayer.invalid_mode": "无效模式。可用模式：survival, building",
+  "ai.mode.survival": "生存模式",
+  "ai.mode.building": "建筑模式",
+  "ai.mode.idle": "空闲"
+}

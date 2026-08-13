@@ -1,0 +1,11 @@
+{
+  "itemGroup.mcaiplayer": "MC AI Player",
+  "key.categories.mcaiplayer": "MC AI Player Mod",
+  "commands.mcaiplayer.mode": "Set AI mode to %s",
+  "commands.mcaiplayer.stop": "Stopped AI control",
+  "commands.mcaiplayer.start": "Started AI control in %s mode",
+  "commands.mcaiplayer.invalid_mode": "Invalid mode. Available: survival, building",
+  "ai.mode.survival": "Survival Mode",
+  "ai.mode.building": "Building Mode",
+  "ai.mode.idle": "Idle"
+}
